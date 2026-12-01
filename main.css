@@ -19,5 +19,20 @@ div {
   background-color: blue;
   text-align: right;
 }
+.unit-details {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
 
+.unit-details th,
+.unit-details td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.unit-details tr:nth-child(odd) {
+  background-color: #f2f2f2;
+}
 
